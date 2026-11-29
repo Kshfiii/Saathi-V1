@@ -1,8 +1,8 @@
 # Saathi-V1
 A small, discreet panic button that can be worn as a necklace
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/a603c985-d98b-4341-85b5-25af15891406" /> 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/e968d793-0f13-4be8-8535-dcd25f8efcc8" />
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/a603c985-d98b-4341-85b5-25af15891406" /> 
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/e968d793-0f13-4be8-8535-dcd25f8efcc8" />
 
 
 
