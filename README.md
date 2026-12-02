@@ -12,6 +12,14 @@ Saathi is a bluetooth device that is meant to connect to your phone and send ale
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/0e2bfbb6-0d5d-4d36-9bb6-1a8dd0521958" />
 
 
+### Schematics
+<img width="2318" height="1606" alt="image" src="https://github.com/user-attachments/assets/a005a5cd-71f4-4d99-86cf-3f9549ac4fde" />
+
+
+### PCB
+<img width="2318" height="1606" alt="image" src="https://github.com/user-attachments/assets/94c89257-f46e-4719-bfac-d3d42e6457a3" />
+
+
 ## Components 
 ### Saathi uses:
 
@@ -25,13 +33,6 @@ Saathi is a bluetooth device that is meant to connect to your phone and send ale
 - AP2112K-3.3 - Steps the battery voltage down to 3.3v to safely supply to Esp32
 
 <img width="748" alt="image" src="https://github.com/user-attachments/assets/93550294-6e83-431a-afc4-65eaa4ab7b32" />
-
-### Schematics
-<img width="2318" height="1606" alt="image" src="https://github.com/user-attachments/assets/a005a5cd-71f4-4d99-86cf-3f9549ac4fde" />
-
-
-### PCB
-<img width="2318" height="1606" alt="image" src="https://github.com/user-attachments/assets/94c89257-f46e-4719-bfac-d3d42e6457a3" />
 
 
 
