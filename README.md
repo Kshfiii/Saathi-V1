@@ -1,19 +1,36 @@
 # Saathi-V1
-A small, discreet panic button that can be worn as a necklace
+A small, discreet panic button that can be worn as a necklace. 
 
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/a603c985-d98b-4341-85b5-25af15891406" /> 
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/e968d793-0f13-4be8-8535-dcd25f8efcc8" />
 
 
+## About
+Saathi is a bluetooth device that is meant to connect to your phone and send alerts when it is triggered, which happens when the button is pressed twice. It has a small footprint, fitting inside a 5 cm diameter cylindrical body.
 
-
-## Project Snippets 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/ac113bf5-22c7-46e9-a2ab-8c40e8473ce6" />
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/0e2bfbb6-0d5d-4d36-9bb6-1a8dd0521958" />
 
-## Components 
 
-<img width="748" height="817" alt="image" src="https://github.com/user-attachments/assets/93550294-6e83-431a-afc4-65eaa4ab7b32" />
+## Components 
+### Saathi uses:
+Tactile Switch - It's a trigger to send the message
+
+- ESP32-wroom-32U module - This is the brain of the device, detects the button press, sends commands to phone
+- External Antenna - Enables bluetooth communication 
+- 3.7V 70mAh Li-ion Rechargeable Battery - Power the device
+- 16-pin USB connector - It's used to communicate with esp32 to upload code and easily charge the device
+- CP2102N-QFN24 UART bridge - The module can't communicate with the usb connector directly, so this acts like a bridge and helps upload code
+- TP4056, FS8205A, DW01A - charging and protecting the battery from overcharging
+- AP2112K-3.3 - Steps the battery voltage down to 3.3v to safely supply to Esp32
+
+<img width="748" alt="image" src="https://github.com/user-attachments/assets/93550294-6e83-431a-afc4-65eaa4ab7b32" />
+
+### Schematics
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/bf08c12b-1dfb-4e83-8424-24e4815bac0b" />
+
+### PCB
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/975606e0-756f-4e2f-86e3-c07adcdf3877" />
 
 
 ## Bill of Materials
