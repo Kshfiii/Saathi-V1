@@ -14,8 +14,8 @@ Saathi is a bluetooth device that is meant to connect to your phone and send ale
 
 ## Components 
 ### Saathi uses:
-Tactile Switch - It's a trigger to send the message
 
+- Tactile Switch - It's a trigger to send the message
 - ESP32-wroom-32U module - This is the brain of the device, detects the button press, sends commands to phone
 - External Antenna - Enables bluetooth communication 
 - 3.7V 70mAh Li-ion Rechargeable Battery - Power the device
@@ -27,10 +27,12 @@ Tactile Switch - It's a trigger to send the message
 <img width="748" alt="image" src="https://github.com/user-attachments/assets/93550294-6e83-431a-afc4-65eaa4ab7b32" />
 
 ### Schematics
-<img width="1000" alt="image" src="https://github.com/user-attachments/assets/bf08c12b-1dfb-4e83-8424-24e4815bac0b" />
+<img width="2318" height="1606" alt="image" src="https://github.com/user-attachments/assets/a005a5cd-71f4-4d99-86cf-3f9549ac4fde" />
+
 
 ### PCB
-<img width="1000" alt="image" src="https://github.com/user-attachments/assets/975606e0-756f-4e2f-86e3-c07adcdf3877" />
+<img width="2318" height="1606" alt="image" src="https://github.com/user-attachments/assets/94c89257-f46e-4719-bfac-d3d42e6457a3" />
+
 
 
 ## Bill of Materials
