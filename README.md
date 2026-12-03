@@ -46,9 +46,11 @@ Saathi is a bluetooth device that is meant to connect to your phone and send ale
 | **AP2112K-3.3** | 10/lot | $2.51 | [Link](https://www.aliexpress.com/item/32998839398.html?spm=a2g0o.productlist.0.0.22a51dc8eE4cEn&mp=1&pdp_npi=6%40dis%21PKR%21PKR+857.08%21PKR+788.01%21%21PKR+788.01%21%21%21%40212e377f17962247602001029e0e40%2166991184963%21ct%21PK%213505987984%21%212%210%21)| 
 | **TP4056 IC** | 100/lot | $4.59 | [Link](https://www.aliexpress.com/item/1005006520142503.html?spm=a2g0o.productlist.0.0.548a6cc3kTOPQ1&mp=1&pdp_npi=6%40dis%21USD%21USD+11.09%21USD+4.59%21%21USD+4.59%21%21%21%40210159d417962269707933070e0f4b%2112000037514108642%21ct%21PK%213505987984%21%211%210%21)| 
 | **FS8205A** | 50/lot | $$2.43 | [Link](https://www.aliexpress.com/item/1005003032871191.html?spm=a2g0o.productlist.main.3.548a6cc3kTOPQ1&algo_pvid=4ce00837-3fad-4076-aa0b-110a3939d493&algo_exp_id=4ce00837-3fad-4076-aa0b-110a3939d493-2&pdp_ext_f=%7B%22order%22%3A%2277%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D&pdp_npi=6%40dis%21USD%212.17%212.06%21%21%212.17%212.06%21%402101528c17962269692353103e11ca%2112000023344386707%21sea%21PK%213505987984%21X%211%210%21n_tag%3A-29919%3Bd%3A2bc711c5%3Bm03_new_user%3A-29895&curPageLogUid=1VXYm9fXnJvE&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005003032871191%7C_p_origin_prod%3A)| 
-| **Capicitors** | :---: | :--- | :--- | 
-| **Resistors** | :---: | :--- | :--- | 
+| **Capicitors** | 100 | 1.10 | [Link](https://instock.pk/0-1-uf-50v-smd-capacitor.html) | 
+| **Resistors** | 10 | 1.81 | [Link](https://ewall.com.pk/product_view/k-package-size-1206-smd-resistor5-pcs-packet/1220)| 
+| **Hot Air Gun** | 1 | 18.06 | [](https://lsttool.com/product/kada-887ds-hot-air-gun-rework-station-with-led-display-adjustable-temperature-portable-heat-gun/) |
 | **PCB + Shipping** | 2| $5.00 + 36.00 | [Link](jlcpcb.com)| 
-| **Total Build Cost:** |  | **~$65.50** |
+| **Miscellaneous** | - | $10.00 | [Link](aliexpress.com)| 
+| **Total Build Cost:** |  | **~$97.50** |
 
 
