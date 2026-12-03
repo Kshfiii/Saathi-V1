@@ -49,6 +49,6 @@ Saathi is a bluetooth device that is meant to connect to your phone and send ale
 | **Capicitors** | :---: | :--- | :--- | 
 | **Resistors** | :---: | :--- | :--- | 
 | **PCB + Shipping** | 2| $5.00 + 36.00 | [Link](jlcpcb.com)| 
-| **Total Build Cost:** |  | **~$55.00** |
+| **Total Build Cost:** |  | **~$65.50** |
 
 
