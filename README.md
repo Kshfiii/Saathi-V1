@@ -6,6 +6,12 @@ A small, discreet panic button that can be worn as a necklace.
 
 
 ## About
+
+### Why I made this
+Recently, I've been getting into a bunch of cabs to go around the city. While I haven't been in an unfortunate situation, I dont feel pariticularly comfortable given the amount of incidents that surface every other day about a women being harrassed or threatened. I went looking online for something to find a panic button, but I was shocked to see that there were no good options, especially none that I could easily access in case of danger. Since I knew hardware, I decided to make my own panic button, one that could be easily accessed and discreet enough to not escalate the situation. Saathi means companion in my native language, and since the device is meant to be there when no one else is, its a saathi :)
+
+### The Device
+
 Saathi is a bluetooth device that is meant to connect to your phone and send alerts when it is triggered. It has a small footprint, fitting inside a 5 cm<sup>3</sup>  cylindrical body. Saathi uses Bluetooth low energy (BLE) to sustain its battery for a long time, it remains in sleep mode until its triggered by the user, which makes it active and send a signal to the phone, further processing will be done by an application which is under development. The correct functioning of this device will entail that it sucessfully connects to bluetooth and can send a signal to the phone. 
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/ac113bf5-22c7-46e9-a2ab-8c40e8473ce6" />
